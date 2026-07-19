@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Derivando" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/primary</item>
+
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#4FA3C1</item>
+
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="colorSurface">#FFFFFF</item>
+
+        <item name="colorOnSurface">#222222</item>
+
+        <item name="colorOnSurfaceVariant">#6B6B6B</item>
+
+        <item name="colorOutline">#78909C</item>
+
+        <item name="android:statusBarColor">#1E5F78</item>
+
+    </style>
+
+    <style
+        name="PopupMenuStyle"
+        parent="Widget.Material3.PopupMenu">
+
+        <item name="android:textColor">@color/black</item>
+
+        <item name="android:popupBackground">@color/white</item>
+
+    </style>
+
+</resources>
